@@ -1,0 +1,9 @@
+# Локальные базы, служебные файлы и окружения
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.sqlite*
+*.db
+*.1CD
+.env
