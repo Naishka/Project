@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Document uuid="70ccc4e8-2421-55bf-93f5-c78aa7f6b436">
+        <InternalInfo>
+        <xr:GeneratedType name="DocumentObject.ЖурналыПосещаемости" category="Object"><xr:TypeId>317d2c68-1b17-5558-b310-9df960858bfb</xr:TypeId><xr:ValueId>3a880d46-a22c-5aa2-8909-1adfc2866e1d</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentRef.ЖурналыПосещаемости" category="Ref"><xr:TypeId>0882186f-95b4-5c33-bfd0-b5acc5350695</xr:TypeId><xr:ValueId>bb6edae2-8090-59cb-b92a-3da9eafa1f78</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentSelection.ЖурналыПосещаемости" category="Selection"><xr:TypeId>f7849798-8a1f-551c-b0e4-1d3a01f00e24</xr:TypeId><xr:ValueId>cf0bfe37-e322-5191-9c9f-41f19c9c4d55</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentList.ЖурналыПосещаемости" category="List"><xr:TypeId>42656a68-5890-5e85-b567-ee162bafee5f</xr:TypeId><xr:ValueId>144213e7-f6da-5e89-9116-b7fbfd4f4d29</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentManager.ЖурналыПосещаемости" category="Manager"><xr:TypeId>9207b376-3ef6-5b34-8867-50b4c450745f</xr:TypeId><xr:ValueId>7fa04498-6d49-5dbc-a5f0-fde0c1a3502b</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>ЖурналыПосещаемости</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Журналы посещаемости</v8:content></v8:item></Synonym>
+            <Comment/>
+            <UseStandardCommands>true</UseStandardCommands>
+            <NumberType>String</NumberType>
+            <NumberLength>11</NumberLength>
+            <NumberAllowedLength>Variable</NumberAllowedLength>
+            <NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <Posting>Allow</Posting>
+            <RealTimePosting>Deny</RealTimePosting>
+            <PostInPrivilegedMode>false</PostInPrivilegedMode>
+            <UnpostInPrivilegedMode>false</UnpostInPrivilegedMode>
+            <DataLockControlMode>Managed</DataLockControlMode>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="53b83763-d92d-5e67-ae1f-10a73efb5377">
+        <Properties>
+            <Name>График</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>График</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:DocumentRef.ГрафикиЗанятий</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="34075e07-eed3-5ffb-953e-6f4bb9cba67a">
+        <Properties>
+            <Name>НачалоЗанятия</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Начало занятия</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>DateTime</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="4849564a-aba6-5732-8339-a4142feb8a67">
+        <Properties>
+            <Name>Группа</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Группа</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.УчебныеГруппы</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="cf012fc8-bd30-5aeb-8b26-5be0b31d755b">
+        <Properties>
+            <Name>Преподаватель</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Преподаватель</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Преподаватели</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="50bae48d-2075-55aa-8a7f-0996659a1b7a">
+        <Properties>
+            <Name>ИдентификаторЗанятия</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Идентификатор занятия</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>36</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <TabularSection uuid="e707c369-ece0-527c-9241-8a28b6d34de3">
+        <InternalInfo>
+            <xr:GeneratedType name="DocumentTabularSection.ЖурналыПосещаемости.Отметки" category="TabularSection"><xr:TypeId>b2538718-a2cc-5a05-bd0f-7db044f5da30</xr:TypeId><xr:ValueId>fec840fb-2d9e-5d5c-8840-f0d1ddf18ed2</xr:ValueId></xr:GeneratedType>
+            <xr:GeneratedType name="DocumentTabularSectionRow.ЖурналыПосещаемости.Отметки" category="TabularSectionRow"><xr:TypeId>e6deed09-a10a-5ef9-9e67-5e63caf3f997</xr:TypeId><xr:ValueId>eabcfd3c-be4d-59f6-aed8-252a650fcb39</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Отметки</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Отметки</v8:content></v8:item></Synonym>
+            <Comment/>
+            <ToolTip/>
+            <FillChecking>DontCheck</FillChecking>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="55605f34-9f6d-5d2f-a750-030cb13e0680">
+        <Properties>
+            <Name>Ученик</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Ученик</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Ученики</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="61ceca1f-1f09-569b-91b5-73d6583dc408">
+        <Properties>
+            <Name>Статус</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Статус</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:EnumRef.СтатусыПосещения</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="e876271e-1784-5eb1-b1b8-caf9675d46bc">
+        <Properties>
+            <Name>ПричинаПропуска</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Причина пропуска</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.ПричиныПропусков</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="574e3097-a254-5085-b4f0-180636f79921">
+        <Properties>
+            <Name>ПодтверждениеПолучено</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Подтверждение получено</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:boolean</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="124d9d49-4b72-59a1-b8b9-9a250781e1e0">
+        <Properties>
+            <Name>УважительныйПропуск</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Подтвержденный уважительный пропуск</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:boolean</v8:Type></Type>
+        </Properties>
+    </Attribute>
+        </ChildObjects>
+    </TabularSection>
+        </ChildObjects>
+    </Document>
+</MetaDataObject>

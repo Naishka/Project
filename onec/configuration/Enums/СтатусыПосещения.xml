@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Enum uuid="d88b4973-f987-5fca-b31e-ab89838ff3e7">
+        <InternalInfo><xr:GeneratedType name="EnumRef.СтатусыПосещения" category="Ref"><xr:TypeId>c0ebb4eb-0301-5e33-937e-64eef2b90464</xr:TypeId><xr:ValueId>e30bd1cb-0a78-5b5e-bb63-42b9a6831384</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="EnumManager.СтатусыПосещения" category="Manager"><xr:TypeId>a20e322d-fa9d-5551-b0b4-9a459ac51ed0</xr:TypeId><xr:ValueId>02c1d0ec-6681-54e7-94ef-2fc62575f12f</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="EnumList.СтатусыПосещения" category="List"><xr:TypeId>68fb78d9-1349-5f6c-9975-720b73a7071f</xr:TypeId><xr:ValueId>8992371a-56ed-50d8-b880-7a675b6c0896</xr:ValueId></xr:GeneratedType></InternalInfo>
+        <Properties><Name>СтатусыПосещения</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Статусы посещения</v8:content></v8:item></Synonym><Comment/>
+            <UseStandardCommands>false</UseStandardCommands>
+        </Properties>
+        <ChildObjects>
+    <EnumValue uuid="91e012f8-bd35-5e52-bd32-e804b1b5002b">
+        <Properties><Name>Присутствовал</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Присутствовал</v8:content></v8:item></Synonym><Comment/></Properties>
+    </EnumValue>
+    <EnumValue uuid="70b49441-9aca-5be4-aac7-991660cf15da">
+        <Properties><Name>Отсутствовал</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Отсутствовал</v8:content></v8:item></Synonym><Comment/></Properties>
+    </EnumValue></ChildObjects>
+    </Enum>
+</MetaDataObject>

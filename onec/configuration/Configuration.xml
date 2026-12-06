@@ -273,6 +273,9 @@
 			<Catalog>УчебныеГруппы</Catalog>
 			<Catalog>ПричиныОтменыЗанятий</Catalog>
 			<Document>ГрафикиЗанятий</Document>
+			<Catalog>ПричиныПропусков</Catalog>
+			<Document>ЖурналыПосещаемости</Document>
+			<Enum>СтатусыПосещения</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
