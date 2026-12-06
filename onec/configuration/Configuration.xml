@@ -263,6 +263,7 @@
 			<Subsystem>УчебныеСправочники</Subsystem>
 			<CommonModule>ПерерасчетыЦентра</CommonModule>
 			<CommonModule>УчебныеПроверкиСправочников</CommonModule>
+			<CommonModule>СоставГруппЦентра</CommonModule>
 			<Catalog>Ученики</Catalog>
 			<Catalog>КонтактныеЛица</Catalog>
 			<Catalog>Преподаватели</Catalog>

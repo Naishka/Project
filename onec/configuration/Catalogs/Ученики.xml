@@ -67,6 +67,51 @@
     </Attribute>
         </ChildObjects>
     </TabularSection>
+    <TabularSection uuid="0f921974-4c2b-50b1-900f-e1dcab22a76e">
+        <InternalInfo>
+            <xr:GeneratedType name="CatalogTabularSection.Ученики.СоставГрупп" category="TabularSection">
+                <xr:TypeId>66e53936-0b88-5f9e-95ac-e7e9ca726ce4</xr:TypeId>
+                <xr:ValueId>47b6681d-6951-547f-95c5-a4d8a9358bf0</xr:ValueId>
+            </xr:GeneratedType>
+            <xr:GeneratedType name="CatalogTabularSectionRow.Ученики.СоставГрупп" category="TabularSectionRow">
+                <xr:TypeId>feaf341d-83ca-5526-a051-3d0195d711db</xr:TypeId>
+                <xr:ValueId>bf533029-ac20-5216-b19f-cbb1e4acdf0c</xr:ValueId>
+            </xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>СоставГрупп</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Группы и периоды участия</v8:content></v8:item></Synonym>
+            <Comment/>
+            <ToolTip><v8:item><v8:lang>ru</v8:lang><v8:content>Дата выбытия — первый день вне группы. Пустая дата означает открытое зачисление.</v8:content></v8:item></ToolTip>
+            <FillChecking>DontCheck</FillChecking>
+        </Properties>
+        <ChildObjects>
+            <Attribute uuid="fcd3bda3-fbdd-52a6-8409-25f66b576d30">
+                <Properties>
+                    <Name>Группа</Name>
+                    <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Группа</v8:content></v8:item></Synonym>
+                    <Comment/>
+                    <Type><v8:Type>cfg:CatalogRef.УчебныеГруппы</v8:Type></Type>
+                </Properties>
+            </Attribute>
+            <Attribute uuid="d0d035e8-3c57-51ef-afea-fefb70bd5ac0">
+                <Properties>
+                    <Name>ДатаВступления</Name>
+                    <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Дата вступления</v8:content></v8:item></Synonym>
+                    <Comment/>
+                    <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+                </Properties>
+            </Attribute>
+            <Attribute uuid="943a8a9e-c929-5c6c-a2d6-b1accd41a0b7">
+                <Properties>
+                    <Name>ДатаВыбытия</Name>
+                    <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Дата выбытия</v8:content></v8:item></Synonym>
+                    <Comment/>
+                    <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+                </Properties>
+            </Attribute>
+        </ChildObjects>
+    </TabularSection>
         </ChildObjects>
     </Catalog>
 </MetaDataObject>
