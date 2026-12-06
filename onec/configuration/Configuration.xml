@@ -261,6 +261,7 @@
 			<Language>Русский</Language>
 			<Subsystem>УченикиИПредставители</Subsystem>
 			<Subsystem>УчебныеСправочники</Subsystem>
+			<Subsystem>Расписание</Subsystem>
 			<CommonModule>ПерерасчетыЦентра</CommonModule>
 			<CommonModule>УчебныеПроверкиСправочников</CommonModule>
 			<CommonModule>СоставГруппЦентра</CommonModule>
@@ -270,6 +271,8 @@
 			<Catalog>Предметы</Catalog>
 			<Catalog>Кабинеты</Catalog>
 			<Catalog>УчебныеГруппы</Catalog>
+			<Catalog>ПричиныОтменыЗанятий</Catalog>
+			<Document>ГрафикиЗанятий</Document>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

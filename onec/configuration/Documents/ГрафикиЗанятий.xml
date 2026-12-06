@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Document uuid="e0ec592f-8994-52ad-bb16-0b919b67e0bc">
+        <InternalInfo>
+        <xr:GeneratedType name="DocumentObject.ГрафикиЗанятий" category="Object"><xr:TypeId>5a1169c8-fef3-5937-9577-5552ca5c77a9</xr:TypeId><xr:ValueId>eec6a737-a867-5d13-9311-48ecbb8fb35d</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentRef.ГрафикиЗанятий" category="Ref"><xr:TypeId>6fd7bf89-b3d2-57dc-895b-377334e16294</xr:TypeId><xr:ValueId>22c8fe7c-8d5b-5934-a54d-df5947bcfd5b</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentSelection.ГрафикиЗанятий" category="Selection"><xr:TypeId>944f00fa-dc8c-53b7-b3e5-a4ebdd69177d</xr:TypeId><xr:ValueId>9155ff08-8547-578b-95ff-7e64feca79a5</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentList.ГрафикиЗанятий" category="List"><xr:TypeId>0b3093a8-0baa-5405-9c30-b18e9647ef34</xr:TypeId><xr:ValueId>a4049b8a-87e5-514d-9d53-373e4c8ec640</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentManager.ГрафикиЗанятий" category="Manager"><xr:TypeId>2a131824-5fba-54b7-94a0-d59f5ff6b10f</xr:TypeId><xr:ValueId>e4c09c66-6f7f-5e36-a138-8c8d6f6bb624</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>ГрафикиЗанятий</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Графики занятий</v8:content></v8:item></Synonym>
+            <Comment/>
+            <UseStandardCommands>true</UseStandardCommands>
+            <NumberType>String</NumberType>
+            <NumberLength>11</NumberLength>
+            <NumberAllowedLength>Variable</NumberAllowedLength>
+            <NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <Posting>Allow</Posting>
+            <RealTimePosting>Deny</RealTimePosting>
+            <PostInPrivilegedMode>false</PostInPrivilegedMode>
+            <UnpostInPrivilegedMode>false</UnpostInPrivilegedMode>
+            <DataLockControlMode>Managed</DataLockControlMode>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="9fa77b9c-e0f7-5688-a98e-57a39450998f">
+        <Properties>
+            <Name>Группа</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Группа</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.УчебныеГруппы</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="082a056d-1427-598e-9f30-87bdc5757dcf">
+        <Properties>
+            <Name>МесяцРасписания</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Месяц расписания</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="7b1f3986-41d1-5226-93fc-518a0a7ac078">
+        <Properties>
+            <Name>Предмет</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Предмет</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Предметы</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <TabularSection uuid="dc1266e9-33c2-5fc5-b71f-8f43c8e64e69">
+        <InternalInfo>
+            <xr:GeneratedType name="DocumentTabularSection.ГрафикиЗанятий.Занятия" category="TabularSection"><xr:TypeId>4fe91b4f-1156-54fa-a398-f2f78440e235</xr:TypeId><xr:ValueId>52fbd779-4fb7-50b6-bc8a-8a5bfb917d55</xr:ValueId></xr:GeneratedType>
+            <xr:GeneratedType name="DocumentTabularSectionRow.ГрафикиЗанятий.Занятия" category="TabularSectionRow"><xr:TypeId>579fdb0a-b409-5840-beab-a2cedbb55b39</xr:TypeId><xr:ValueId>2696e088-71b9-531c-a315-3bf9709aa278</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Занятия</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Занятия</v8:content></v8:item></Synonym>
+            <Comment/>
+            <ToolTip/>
+            <FillChecking>DontCheck</FillChecking>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="d5b3dffe-7960-5e0d-a018-8511ab95ab4a">
+        <Properties>
+            <Name>Начало</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Дата и время начала</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>DateTime</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="b174ed12-dae6-5104-b652-d482c40fd75d">
+        <Properties>
+            <Name>Кабинет</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Кабинет</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Кабинеты</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="c4b78a70-f538-5eb2-9810-77eefd48196b">
+        <Properties>
+            <Name>Преподаватель</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Преподаватель</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Преподаватели</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="0da929dd-3664-5dfa-b6e6-ae7ac060dd8c">
+        <Properties>
+            <Name>ПричинаОтмены</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Причина отмены</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.ПричиныОтменыЗанятий</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="30208205-b94f-5c39-a35d-74fbf59e5b58">
+        <Properties>
+            <Name>ОсновнойПреподаватель</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Основной преподаватель</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Преподаватели</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="eb08442f-1886-5aff-92c4-7680f701a18c">
+        <Properties>
+            <Name>ПоВинеЦентра</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Отмена по вине центра</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:boolean</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="0ef10325-8fff-5dae-ab6b-8cf81a4fec58">
+        <Properties>
+            <Name>ОплатаУченикаСохраняется</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Оплата ученика сохраняется</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:boolean</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="8a11f541-8ba9-57a4-bd47-1082c986da0d">
+        <Properties>
+            <Name>ОплатаПреподавателяСохраняется</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Оплата преподавателя сохраняется</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:boolean</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="eae27e0b-0578-5412-b76a-a7ebe80ddd19">
+        <Properties>
+            <Name>ИдентификаторЗанятия</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Идентификатор занятия</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>36</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+        </Properties>
+    </Attribute>
+        </ChildObjects>
+    </TabularSection>
+        </ChildObjects>
+    </Document>
+</MetaDataObject>

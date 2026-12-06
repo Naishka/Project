@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Catalog uuid="99329f2a-b47b-5f44-bbae-6584f6b61cd1">
+        <InternalInfo>
+        <xr:GeneratedType name="CatalogObject.ПричиныОтменыЗанятий" category="Object"><xr:TypeId>b7227b70-5d1d-59fe-9a08-cd16973d724d</xr:TypeId><xr:ValueId>a35d9ef3-f1ea-5af0-be05-a3b30721ccf1</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogRef.ПричиныОтменыЗанятий" category="Ref"><xr:TypeId>504869b0-ce3d-506f-ac93-11e815ebb409</xr:TypeId><xr:ValueId>09d94ba0-bdd1-581b-9891-37126f731011</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogSelection.ПричиныОтменыЗанятий" category="Selection"><xr:TypeId>475823f0-860e-51b1-9b35-b0268ad62ae8</xr:TypeId><xr:ValueId>5fc18270-2dd7-5acf-b366-98ff17100147</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogList.ПричиныОтменыЗанятий" category="List"><xr:TypeId>6b94f6cd-e6dd-58b1-99bc-8ac42850ea66</xr:TypeId><xr:ValueId>1d3328c2-c079-56b3-a52c-449f28e5da07</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogManager.ПричиныОтменыЗанятий" category="Manager"><xr:TypeId>e1470e6b-a260-5c1a-b408-146886836379</xr:TypeId><xr:ValueId>6bf23289-1df5-58dd-989f-43a4f34c0d36</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>ПричиныОтменыЗанятий</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Причины отмены занятий</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Hierarchical>false</Hierarchical>
+            <UseStandardCommands>true</UseStandardCommands>
+            <CodeLength>9</CodeLength>
+            <CodeType>String</CodeType>
+            <CodeAllowedLength>Variable</CodeAllowedLength>
+            <CodeSeries>WholeCatalog</CodeSeries>
+            <DescriptionLength>150</DescriptionLength>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <DefaultPresentation>AsDescription</DefaultPresentation>
+            <EditType>InDialog</EditType>
+            <InputByString><xr:Field>Catalog.ПричиныОтменыЗанятий.StandardAttribute.Description</xr:Field></InputByString>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="cc9512aa-58a8-5f04-ba51-68fea6363d51">
+        <Properties>
+            <Name>ПоВинеЦентра</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>По вине центра</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:boolean</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="f050244a-5629-5909-9cc8-d0439e02f20f">
+        <Properties>
+            <Name>ОплатаУченикаСохраняется</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Оплата ученика сохраняется</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:boolean</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="ddfbf250-9327-57bf-8b02-16da398b04dc">
+        <Properties>
+            <Name>ОплатаПреподавателяСохраняется</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Оплата преподавателя сохраняется</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:boolean</v8:Type></Type>
+        </Properties>
+    </Attribute>
+        </ChildObjects>
+    </Catalog>
+</MetaDataObject>
