@@ -3,6 +3,7 @@ import argparse
 import calendar
 import html
 import json
+import re
 import secrets
 import sqlite3
 import sys
@@ -11,7 +12,7 @@ from contextlib import closing
 from datetime import date
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib import request, error, parse
+from urllib import request, parse
 
 HERE = Path(__file__).resolve().parent
 RULES = json.loads((HERE / "rules.json").read_text(encoding="utf-8"))
@@ -98,33 +99,79 @@ def money(kopecks):
     return f"{kopecks // 100:,}".replace(",", " ") + f",{kopecks % 100:02d} ₽"
 
 
+def model_explanation(model, fragments, months_remaining):
+    instruction = (
+        "Объясни по-русски причину результата досрочного завершения абонемента. "
+        "Используй только переданные правила и признак наличия будущих месяцев. "
+        "Одним или двумя предложениями поясни, почему месяц завершения оплачивается "
+        "полностью и что происходит с будущими месяцами. Если будущих месяцев нет, "
+        "укажи, что возврата по этому основанию нет. Используй слова «половина» "
+        "или «часть стоимости» по правилу. Не пиши суммы, числа, даты, ссылки "
+        "и другие основания возврата. Верни JSON с полем explanation."
+    )
+    schema = {
+        "type": "object",
+        "properties": {"explanation": {"type": "string"}},
+        "required": ["explanation"],
+        "additionalProperties": False,
+    }
+    context = {
+        "rules": list(fragments.values()),
+        "has_future_months": months_remaining > 0,
+    }
+    payload = {
+        "model": model,
+        "stream": False,
+        "think": False,
+        "format": schema,
+        "options": {"temperature": 0, "num_ctx": 2048, "num_predict": 180},
+        "messages": [
+            {"role": "system", "content": instruction},
+            {"role": "user", "content": json.dumps(context, ensure_ascii=False)},
+        ],
+    }
+    req = request.Request(
+        "http://127.0.0.1:11434/api/chat",
+        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+    )
+    with request.urlopen(req, timeout=45) as response:
+        answer = json.loads(response.read(80000))
+    if answer.get("done") is not True:
+        raise ValueError("Ollama вернула незавершенный ответ.")
+    result = json.loads(answer["message"]["content"])
+    explanation = result["explanation"].strip()
+    if not 30 <= len(explanation) <= 500 or re.search(r"[\d₽$€%]", explanation):
+        raise ValueError("Ответ модели вышел за пределы формата пояснения.")
+    return explanation, answer["model"]
+
+
 def explain(s, model=None):
     s = validate_snapshot(s)
     rule = RULES[s["rule_id"]]
-    mode = "Резервный режим · локальные правила"
-    order = ["elapsed", "future"]
+    result = (
+        f"Возврат {money(s['refund_kopecks'])}. "
+        f"Полных месяцев после месяца закрытия: {s['months_remaining']} из {s['months_total']}."
+    )
+    body = " ".join(rule["fragments"].values())
+    explanation = {
+        "mode": "Резервный режим · локальные правила",
+        "text": result + " " + body,
+        "source": rule["source"],
+        "rule_id": s["rule_id"],
+    }
     if model:
-        # Модель выбирает порядок подтвержденных фрагментов. Текст и суммы выводит стенд.
-        instruction = ("Верни JSON с ключом order: перестановку идентификаторов elapsed и future. "
-                       "Начни с фрагмента, отвечающего на вопрос: почему получилась такая сумма возврата?")
-        payload = dict(model=model, stream=False, format="json",messages=[
-            {"role":"system","content":instruction},
-            {"role":"user","content":json.dumps({"fragments":rule["fragments"],
-                    "months_remaining":s["months_remaining"]},ensure_ascii=False)}])
         try:
-            req = request.Request("http://127.0.0.1:11434/api/chat", data=json.dumps(payload).encode(),
-                                  headers={"Content-Type":"application/json"})
-            with request.urlopen(req,timeout=5) as response:
-                answer = json.loads(response.read(80000))["message"]["content"]
-            chosen = json.loads(answer)["order"]
-            if isinstance(chosen, list) and sorted(chosen) == sorted(order):
-                order = chosen
-                mode = "Локальная модель · выбор порядка выдержек"
-        except (OSError, ValueError, KeyError, TypeError, error.URLError):
-            pass
-    body = " ".join(rule["fragments"][key] for key in order)
-    result = f"Возврат {money(s['refund_kopecks'])}. Полных месяцев после месяца закрытия: {s['months_remaining']} из {s['months_total']}."
-    return {"mode":mode,"text":result+" "+body,"source":rule["source"],"rule_id":s["rule_id"]}
+            generated, model_used = model_explanation(model, rule["fragments"], s["months_remaining"])
+        except (OSError, ValueError, KeyError, TypeError, AttributeError):
+            return explanation
+        explanation.update(
+            mode=f"Локальная модель · {model_used}",
+            text=result + " " + generated,
+            model=model_used,
+            rule_text=body,
+        )
+    return explanation
 
 
 def e(value):
@@ -189,7 +236,12 @@ def application(db, model, token, method, path, data):
         s=validate_snapshot(json.loads(row[0])); body=BACK+'<h1>Перерасчет проведен</h1>'+detail(s,"Документ перерасчета")
         if data.get('explain')=='1':
             a=explain(s,model)
-            body+=f'<section><h2>Объяснение суммы</h2><p class="muted">{e(a["mode"])}</p><p>{e(a["text"])}</p><p class="muted">{e(a["source"])} · {e(a["rule_id"])}</p></section>'
+            basis = f'<p class="muted">{e(a["rule_text"])}</p>' if a.get("rule_text") else ""
+            body += (
+                f'<section><h2>Объяснение суммы</h2><p class="muted">{e(a["mode"])}</p>'
+                f'<p>{e(a["text"])}</p>{basis}'
+                f'<p class="muted">{e(a["source"])} · {e(a["rule_id"])}</p></section>'
+            )
         else:body+=f'<a href="/document?id={e(sid)}&amp;explain=1">Объяснить сумму</a>'
         return 200,page("Проведенный перерасчет",body)
     return 404,page("Страница не найдена",BACK+'<h1>Страница не найдена</h1>')

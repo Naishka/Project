@@ -72,15 +72,29 @@ class SettlementTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             app.explain(s)
 
-    def test_model_selection_contract(self):
+    def test_models_wording_uses_saved_numbers_and_rules(self):
         s = app.post(self.db, "SUB-001", "2026-10-21")
-        good = {"message": {"content": '{"order":["future","elapsed"]}'}}
+        generated = "Месяц завершения оплачен полностью. За будущие месяцы возвращается половина стоимости."
+        reply = {
+            "done": True,
+            "model": "qwen3:8b",
+            "message": {"content": json.dumps({"explanation": generated}, ensure_ascii=False)},
+        }
         with patch("webapp.request.urlopen") as mock_get:
-            mock_get.return_value.__enter__.return_value.read.return_value = json.dumps(good).encode()
-            result = app.explain(s, "local-model")
-        self.assertIn("Локальная модель", result["mode"])
-        self.assertIn("4 000,00", result["text"])
-        self.assertLess(result["text"].index("За оставшиеся"), result["text"].index("Оплата за"))
+            reader = mock_get.return_value.__enter__.return_value
+            reader.read.return_value = json.dumps(reply).encode()
+            result = app.explain(s, "qwen3:8b")
+            self.assertEqual(result["model"], "qwen3:8b")
+            self.assertIn(generated, result["text"])
+            self.assertIn("4 000,00", result["text"])
+            self.assertIn("За оставшиеся", result["rule_text"])
+
+            reply["message"]["content"] = '{"explanation":"Сумма ошибочно изменена на 9000 рублей."}'
+            reader.read.return_value = json.dumps(reply).encode()
+            rejected = app.explain(s, "qwen3:8b")
+            self.assertNotIn("model", rejected)
+            self.assertIn("4 000,00", rejected["text"])
+            self.assertNotIn("9000", rejected["text"])
 
 
 if __name__ == "__main__":
