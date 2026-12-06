@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Catalog uuid="d85f917e-6102-57a6-a9c4-52a96e350b39">
+        <InternalInfo>
+        <xr:GeneratedType name="CatalogObject.Преподаватели" category="Object"><xr:TypeId>0281f1a0-34a7-5089-afaa-779ab378f0f2</xr:TypeId><xr:ValueId>c982ba18-abf0-529f-b77a-2fbbe8dd455e</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogRef.Преподаватели" category="Ref"><xr:TypeId>c93cba38-d614-5a10-89cc-54d0b2be4138</xr:TypeId><xr:ValueId>6131233a-adff-5346-befc-5417d2767506</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogSelection.Преподаватели" category="Selection"><xr:TypeId>0cbdab5a-2708-53fa-8f91-42c7ba04c454</xr:TypeId><xr:ValueId>a4c9addf-4736-5bfd-a55b-e15fabcdb29f</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogList.Преподаватели" category="List"><xr:TypeId>f949b34d-9267-50bb-a49b-a79528ffb719</xr:TypeId><xr:ValueId>d8553ddf-8e98-531b-b394-fcf1ac33de3d</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogManager.Преподаватели" category="Manager"><xr:TypeId>037013aa-ff15-598e-9eec-3b3ce78475ea</xr:TypeId><xr:ValueId>51cf11f2-7c73-5613-959d-011123f07091</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Преподаватели</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Преподаватели</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Hierarchical>false</Hierarchical>
+            <UseStandardCommands>true</UseStandardCommands>
+            <CodeLength>9</CodeLength>
+            <CodeType>String</CodeType>
+            <CodeAllowedLength>Variable</CodeAllowedLength>
+            <CodeSeries>WholeCatalog</CodeSeries>
+            <DescriptionLength>150</DescriptionLength>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <DefaultPresentation>AsDescription</DefaultPresentation>
+            <EditType>InDialog</EditType>
+            <InputByString><xr:Field>Catalog.Преподаватели.StandardAttribute.Description</xr:Field></InputByString>
+        </Properties>
+        <ChildObjects>
+        </ChildObjects>
+    </Catalog>
+</MetaDataObject>

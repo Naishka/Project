@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Catalog uuid="da4c1361-cc9c-5f14-85bf-8df8451a8bc3">
+        <InternalInfo>
+        <xr:GeneratedType name="CatalogObject.Кабинеты" category="Object"><xr:TypeId>4c6682dc-3fdb-5e28-9c61-0d8439d9591b</xr:TypeId><xr:ValueId>2728a945-01e9-57ac-8241-2764f2f8ea43</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogRef.Кабинеты" category="Ref"><xr:TypeId>990120e1-10aa-58ab-ba4a-6481e6a65b51</xr:TypeId><xr:ValueId>a2f5f5c5-c558-5e09-a7c1-70f63e249f25</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogSelection.Кабинеты" category="Selection"><xr:TypeId>47f23e4e-ac10-58bb-a380-fd7cb9e8570d</xr:TypeId><xr:ValueId>dd801392-2019-5acd-af31-6b478e858ba4</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogList.Кабинеты" category="List"><xr:TypeId>1bdce4b6-3536-5ca5-99e6-a6843d58438f</xr:TypeId><xr:ValueId>c87cfdd1-e398-5ed1-8cf6-24ed3f04a4e3</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogManager.Кабинеты" category="Manager"><xr:TypeId>200b0b41-11f2-564a-8956-1eb28906cde0</xr:TypeId><xr:ValueId>16ff5e17-9f5d-5a8d-b525-824b23e201d0</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Кабинеты</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Кабинеты</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Hierarchical>false</Hierarchical>
+            <UseStandardCommands>true</UseStandardCommands>
+            <CodeLength>9</CodeLength>
+            <CodeType>String</CodeType>
+            <CodeAllowedLength>Variable</CodeAllowedLength>
+            <CodeSeries>WholeCatalog</CodeSeries>
+            <DescriptionLength>150</DescriptionLength>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <DefaultPresentation>AsDescription</DefaultPresentation>
+            <EditType>InDialog</EditType>
+            <InputByString><xr:Field>Catalog.Кабинеты.StandardAttribute.Description</xr:Field></InputByString>
+        </Properties>
+        <ChildObjects>
+        </ChildObjects>
+    </Catalog>
+</MetaDataObject>

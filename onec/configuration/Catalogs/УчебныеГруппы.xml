@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Catalog uuid="d7e8a448-ed1a-5898-ac61-19bbfbaefff0">
+        <InternalInfo>
+        <xr:GeneratedType name="CatalogObject.УчебныеГруппы" category="Object"><xr:TypeId>f1c555bd-b5ad-5130-8d14-6d2a38e4cd3a</xr:TypeId><xr:ValueId>ed2a707c-510d-5cec-a893-6672fcbdb3d2</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogRef.УчебныеГруппы" category="Ref"><xr:TypeId>e19ab1d0-424d-560f-9849-2bc8f581f242</xr:TypeId><xr:ValueId>3624ba11-00e0-5db8-ba90-0856fccb06ba</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogSelection.УчебныеГруппы" category="Selection"><xr:TypeId>1517af88-b45e-5b02-a337-4271bfd65314</xr:TypeId><xr:ValueId>b1ea7438-ae4f-5d2b-8546-fcd410769e98</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogList.УчебныеГруппы" category="List"><xr:TypeId>f0658489-0395-57b3-895e-7a093385b0ec</xr:TypeId><xr:ValueId>fbb77add-d7b0-5f1d-a7f5-8abada70bcc3</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogManager.УчебныеГруппы" category="Manager"><xr:TypeId>f81b9cd7-1303-5441-a350-c4969aeccd1e</xr:TypeId><xr:ValueId>0861798f-7fff-59a8-ae81-fa68087ac6b2</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>УчебныеГруппы</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Группы</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Hierarchical>false</Hierarchical>
+            <UseStandardCommands>true</UseStandardCommands>
+            <CodeLength>9</CodeLength>
+            <CodeType>String</CodeType>
+            <CodeAllowedLength>Variable</CodeAllowedLength>
+            <CodeSeries>WholeCatalog</CodeSeries>
+            <DescriptionLength>150</DescriptionLength>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <DefaultPresentation>AsDescription</DefaultPresentation>
+            <EditType>InDialog</EditType>
+            <InputByString><xr:Field>Catalog.УчебныеГруппы.StandardAttribute.Description</xr:Field></InputByString>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="96989c78-5368-5543-a65d-c0b8ddf1384e">
+        <Properties>
+            <Name>Предмет</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Предмет</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Предметы</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="c0e3dc97-de34-5aad-9b37-ab1c5194e95f">
+        <Properties>
+            <Name>ОсновнойПреподаватель</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Основной преподаватель</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Преподаватели</v8:Type></Type>
+        </Properties>
+    </Attribute>
+        </ChildObjects>
+    </Catalog>
+</MetaDataObject>

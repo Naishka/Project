@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Catalog uuid="837bf3fd-a7b7-5fff-8d94-2c5200187915">
+        <InternalInfo>
+        <xr:GeneratedType name="CatalogObject.Предметы" category="Object"><xr:TypeId>c814a203-60c2-5f5b-abbd-8910edf47ed1</xr:TypeId><xr:ValueId>9042de26-c92e-520f-97fd-f7714cff314f</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogRef.Предметы" category="Ref"><xr:TypeId>33b9e7fc-3669-5a10-9a5d-1a54ff655f58</xr:TypeId><xr:ValueId>8ee45c60-5138-547f-a495-e93e47afef64</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogSelection.Предметы" category="Selection"><xr:TypeId>d15b350b-a3f9-5a7f-91a6-c30afbad285b</xr:TypeId><xr:ValueId>0cdcf7b6-8da6-557f-a492-eaa280d9603b</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogList.Предметы" category="List"><xr:TypeId>4e2d84b8-f13e-5ea8-9730-5b3f9cb6eb8b</xr:TypeId><xr:ValueId>02cbd15b-0afb-5a69-b10a-ecf1af7dc748</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogManager.Предметы" category="Manager"><xr:TypeId>c11da21e-bf44-5f4d-aa20-93fe33f84c3a</xr:TypeId><xr:ValueId>ea044449-dbb9-5227-98d2-40be89176d68</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Предметы</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Предметы</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Hierarchical>false</Hierarchical>
+            <UseStandardCommands>true</UseStandardCommands>
+            <CodeLength>9</CodeLength>
+            <CodeType>String</CodeType>
+            <CodeAllowedLength>Variable</CodeAllowedLength>
+            <CodeSeries>WholeCatalog</CodeSeries>
+            <DescriptionLength>150</DescriptionLength>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <DefaultPresentation>AsDescription</DefaultPresentation>
+            <EditType>InDialog</EditType>
+            <InputByString><xr:Field>Catalog.Предметы.StandardAttribute.Description</xr:Field></InputByString>
+        </Properties>
+        <ChildObjects>
+        </ChildObjects>
+    </Catalog>
+</MetaDataObject>

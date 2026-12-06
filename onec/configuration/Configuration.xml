@@ -260,10 +260,15 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>УченикиИПредставители</Subsystem>
+			<Subsystem>УчебныеСправочники</Subsystem>
 			<CommonModule>ПерерасчетыЦентра</CommonModule>
 			<CommonModule>УчебныеПроверкиСправочников</CommonModule>
 			<Catalog>Ученики</Catalog>
 			<Catalog>КонтактныеЛица</Catalog>
+			<Catalog>Преподаватели</Catalog>
+			<Catalog>Предметы</Catalog>
+			<Catalog>Кабинеты</Catalog>
+			<Catalog>УчебныеГруппы</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
