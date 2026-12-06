@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Catalog uuid="53c8353a-9f8f-5ad2-ae3b-054382f25548">
+        <InternalInfo>
+        <xr:GeneratedType name="CatalogObject.Ученики" category="Object"><xr:TypeId>929ae645-2ad0-510a-baa0-cfe179f45d33</xr:TypeId><xr:ValueId>2bd3edcf-1511-525a-b7c1-946b55a09934</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogRef.Ученики" category="Ref"><xr:TypeId>ee89d307-e923-5941-8abf-fc6428534f74</xr:TypeId><xr:ValueId>341c825d-3864-5388-9bac-d50c4b372030</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogSelection.Ученики" category="Selection"><xr:TypeId>8791598a-2791-5994-bdd3-6dfdee8dafd4</xr:TypeId><xr:ValueId>3bc63bf1-a937-5b17-a6c1-5fdcd6595930</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogList.Ученики" category="List"><xr:TypeId>0f64ff8a-b4a2-5bd8-aa7e-7a9405f55116</xr:TypeId><xr:ValueId>2354e56f-01a4-50e1-b18d-b2d350bdf751</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogManager.Ученики" category="Manager"><xr:TypeId>950e3c18-68bf-55e9-9545-21571ea834d1</xr:TypeId><xr:ValueId>a1d9f63d-47e5-5a2e-8739-9393b6a35371</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Ученики</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Ученики</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Hierarchical>false</Hierarchical>
+            <UseStandardCommands>true</UseStandardCommands>
+            <CodeLength>9</CodeLength>
+            <CodeType>String</CodeType>
+            <CodeAllowedLength>Variable</CodeAllowedLength>
+            <CodeSeries>WholeCatalog</CodeSeries>
+            <DescriptionLength>150</DescriptionLength>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <DefaultPresentation>AsDescription</DefaultPresentation>
+            <EditType>InDialog</EditType>
+            <InputByString><xr:Field>Catalog.Ученики.StandardAttribute.Description</xr:Field></InputByString>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="d1d473dd-2068-593c-a33d-45cc706ed785">
+        <Properties>
+            <Name>ДатаРождения</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Дата рождения</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <TabularSection uuid="d4bd8f2e-a09d-5ecb-ba26-34ba31e1a69f">
+        <InternalInfo>
+            <xr:GeneratedType name="CatalogTabularSection.Ученики.Представители" category="TabularSection"><xr:TypeId>07219834-32d5-54af-806b-dc15e5369269</xr:TypeId><xr:ValueId>2e2e3fee-0674-5c54-828b-c401a35b9f15</xr:ValueId></xr:GeneratedType>
+            <xr:GeneratedType name="CatalogTabularSectionRow.Ученики.Представители" category="TabularSectionRow"><xr:TypeId>e8855163-60f8-585c-96b1-91c88d0b94a2</xr:TypeId><xr:ValueId>d22e0298-8aad-5938-a7b3-12a8ab90eb84</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Представители</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Представители</v8:content></v8:item></Synonym>
+            <Comment/>
+            <ToolTip/>
+            <FillChecking>DontCheck</FillChecking>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="503218b2-55ae-5e8e-a416-ea3c7ad22349">
+        <Properties>
+            <Name>КонтактноеЛицо</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Контактное лицо</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.КонтактныеЛица</v8:Type></Type>
+        </Properties>
+    </Attribute>
+        
+    <Attribute uuid="219497ea-1c6f-5c40-8008-8298e582408e">
+        <Properties>
+            <Name>КемПриходится</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Кем приходится</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>60</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+        </Properties>
+    </Attribute>
+        </ChildObjects>
+    </TabularSection>
+        </ChildObjects>
+    </Catalog>
+</MetaDataObject>
