@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Document uuid="3293e277-bcf5-5181-8ae2-5dce4dd6d300">
+        <InternalInfo><xr:GeneratedType name="DocumentObject.НачислениеОплатыПреподавателю" category="Object"><xr:TypeId>8744742e-cbd5-5aa3-a3d4-8d5dd81d6b3f</xr:TypeId><xr:ValueId>6b039d15-e4cc-599f-ad50-df6315283179</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentRef.НачислениеОплатыПреподавателю" category="Ref"><xr:TypeId>68991799-8e09-54c0-af2d-811102a6ff72</xr:TypeId><xr:ValueId>12a8221b-9d6d-5e21-9c83-57d9acfa43f6</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentSelection.НачислениеОплатыПреподавателю" category="Selection"><xr:TypeId>67e89faa-5d74-53ae-9c8c-724a7f3b00ed</xr:TypeId><xr:ValueId>1c516a1c-bb16-5c31-ae91-b8cd962ff793</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentList.НачислениеОплатыПреподавателю" category="List"><xr:TypeId>082b3060-31fd-5493-b624-9456672afd36</xr:TypeId><xr:ValueId>8d2fabfe-2ee2-58f9-8dbf-d4586a35a357</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentManager.НачислениеОплатыПреподавателю" category="Manager"><xr:TypeId>9d61cd16-2e1c-5180-9301-1181274e00dc</xr:TypeId><xr:ValueId>5e0a9b68-6392-56cb-b512-e11a98932821</xr:ValueId></xr:GeneratedType></InternalInfo>
+        <Properties>
+            <Name>НачислениеОплатыПреподавателю</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Начисление оплаты преподавателю</v8:content></v8:item></Synonym>
+            <Comment/>
+            <UseStandardCommands>true</UseStandardCommands>
+            <NumberType>String</NumberType>
+            <NumberLength>11</NumberLength>
+            <NumberAllowedLength>Variable</NumberAllowedLength>
+            <NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <Posting>Allow</Posting>
+            <RealTimePosting>Deny</RealTimePosting>
+            <PostInPrivilegedMode>false</PostInPrivilegedMode>
+            <UnpostInPrivilegedMode>false</UnpostInPrivilegedMode>
+            <DataLockControlMode>Managed</DataLockControlMode>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="dfaff861-17fd-5185-adbf-363ba771be18">
+        <Properties>
+            <Name>Преподаватель</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Преподаватель</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Преподаватели</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="8b8a2326-4de8-507e-8b1b-bc6e4e79a7d6">
+        <Properties>
+            <Name>НачалоПериода</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Начало периода</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="654e9d6e-fe5f-5677-aa7f-79632ae21016">
+        <Properties>
+            <Name>КонецПериода</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Конец периода</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="8b2e6abd-7295-58b7-b137-8b1e08851ae5">
+        <Properties>
+            <Name>Итого</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Начислено, руб.</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>15</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <TabularSection uuid="7c12c403-4db3-5911-8b6d-78e6ad49859e">
+        <InternalInfo>
+            <xr:GeneratedType name="DocumentTabularSection.НачислениеОплатыПреподавателю.Занятия" category="TabularSection"><xr:TypeId>ebaf15e3-b221-5a81-b266-729e096f70ea</xr:TypeId><xr:ValueId>55f6076e-4365-5846-af3e-b61a5af5e620</xr:ValueId></xr:GeneratedType>
+            <xr:GeneratedType name="DocumentTabularSectionRow.НачислениеОплатыПреподавателю.Занятия" category="TabularSectionRow"><xr:TypeId>28d346bb-acc1-589e-a06c-fac0b45d4eb8</xr:TypeId><xr:ValueId>14e4d1a3-202a-5aee-b14e-740eb197bf46</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Занятия</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Оплачиваемые занятия</v8:content></v8:item></Synonym>
+            <Comment/>
+            <ToolTip/>
+            <FillChecking>DontCheck</FillChecking>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="6ad46e41-ae3b-5859-abdf-212aa2133334">
+        <Properties>
+            <Name>Начало</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Начало занятия</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>DateTime</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="78702e0e-cc4d-5fcb-adb1-80dd4d8d8b09">
+        <Properties>
+            <Name>Предмет</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Предмет</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Предметы</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="f3ba8ca7-514c-5fed-8bbd-4435f838dc5b">
+        <Properties>
+            <Name>Группа</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Группа</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.УчебныеГруппы</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="c97e0e7b-c970-5306-94ef-cd480e468990">
+        <Properties>
+            <Name>График</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>График занятий</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:DocumentRef.ГрафикиЗанятий</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="d1d34751-e5fc-5815-bfce-8c0b09ee3f4b">
+        <Properties>
+            <Name>ИдентификаторЗанятия</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Идентификатор занятия</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>36</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="37ab09f8-a8f3-5022-8131-f0fee7eaa3f2">
+        <Properties>
+            <Name>ОсновнойПреподаватель</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Основной преподаватель</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Преподаватели</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="15c5e874-90d4-5ff1-88f1-b4f2d62cc926">
+        <Properties>
+            <Name>ПричинаОтмены</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Оплачиваемая отмена</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.ПричиныОтменыЗанятий</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="adae205f-d99c-5942-8e04-6b767a3d069b">
+        <Properties>
+            <Name>Ставка</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Ставка, руб.</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>11</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="2c19f755-d03e-5eab-a149-a6baf855605e">
+        <Properties>
+            <Name>ИсточникСтавки</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Установка ставки</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:DocumentRef.УстановкаОплатыПреподавателей</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="5bb8c70d-60d7-5f11-9066-8934c89059e6">
+        <Properties>
+            <Name>Надбавка</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Надбавка за подмену, руб.</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>11</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="a35fa5e5-37a0-5ab2-bbcc-70255babf61f">
+        <Properties>
+            <Name>Сумма</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Начислено, руб.</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>12</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+    </Attribute>
+        </ChildObjects>
+    </TabularSection>
+        </ChildObjects>
+    </Document>
+</MetaDataObject>

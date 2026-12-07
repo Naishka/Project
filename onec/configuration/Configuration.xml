@@ -263,11 +263,13 @@
 			<Subsystem>УчебныеСправочники</Subsystem>
 			<Subsystem>Расписание</Subsystem>
 			<Subsystem>ОплатаУслуг</Subsystem>
+			<Subsystem>ОплатаПреподавателей</Subsystem>
 			<CommonModule>ПерерасчетыЦентра</CommonModule>
 			<CommonModule>УчебныеПроверкиСправочников</CommonModule>
 			<CommonModule>СоставГруппЦентра</CommonModule>
 			<CommonModule>УчетОплатыЦентра</CommonModule>
 			<CommonModule>ВозвратыУслуг</CommonModule>
+			<CommonModule>РасчетыОплатыПреподавателей</CommonModule>
 			<Catalog>Ученики</Catalog>
 			<Catalog>КонтактныеЛица</Catalog>
 			<Catalog>Преподаватели</Catalog>
@@ -283,6 +285,8 @@
 			<Document>ПокупкаАбонемента</Document>
 			<Document>РазовоеЗанятие</Document>
 			<Document>ПересчетСредств</Document>
+			<Document>УстановкаОплатыПреподавателей</Document>
+			<Document>НачислениеОплатыПреподавателю</Document>
 			<Enum>СтатусыПосещения</Enum>
 			<Enum>ВидыУслуг</Enum>
 			<Enum>ОснованияВозврата</Enum>

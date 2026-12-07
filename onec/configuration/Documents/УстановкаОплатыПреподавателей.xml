@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Document uuid="976d5f74-ac28-50a9-9620-ae5f10b76b72">
+        <InternalInfo><xr:GeneratedType name="DocumentObject.УстановкаОплатыПреподавателей" category="Object"><xr:TypeId>ac02c306-cf1c-51bd-b007-9658276d3ba5</xr:TypeId><xr:ValueId>32d1e10a-801c-514f-bc79-72e031ccc1dc</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentRef.УстановкаОплатыПреподавателей" category="Ref"><xr:TypeId>54318b7e-fce8-5c8f-b8f8-4718f595ddae</xr:TypeId><xr:ValueId>87c1e3d0-c3b7-566a-9180-147849e62b25</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentSelection.УстановкаОплатыПреподавателей" category="Selection"><xr:TypeId>b79b11d2-f9ee-58a8-802a-3f0f504154de</xr:TypeId><xr:ValueId>bf704c68-fc10-5247-9699-e87afe274b5f</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentList.УстановкаОплатыПреподавателей" category="List"><xr:TypeId>ffdacaec-f376-57a8-80a4-a72d4e6fade3</xr:TypeId><xr:ValueId>f445da3a-795d-5401-acc3-ae6726827334</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentManager.УстановкаОплатыПреподавателей" category="Manager"><xr:TypeId>90f675c8-b935-5f4d-aa2a-68c113bcd8c4</xr:TypeId><xr:ValueId>9b0ab101-bf31-59e8-b571-837ec9c6519c</xr:ValueId></xr:GeneratedType></InternalInfo>
+        <Properties>
+            <Name>УстановкаОплатыПреподавателей</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Установка оплаты преподавателей</v8:content></v8:item></Synonym>
+            <Comment/>
+            <UseStandardCommands>true</UseStandardCommands>
+            <NumberType>String</NumberType>
+            <NumberLength>11</NumberLength>
+            <NumberAllowedLength>Variable</NumberAllowedLength>
+            <NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <Posting>Allow</Posting>
+            <RealTimePosting>Deny</RealTimePosting>
+            <PostInPrivilegedMode>false</PostInPrivilegedMode>
+            <UnpostInPrivilegedMode>false</UnpostInPrivilegedMode>
+            <DataLockControlMode>Managed</DataLockControlMode>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="43087ef5-03ac-5381-ad72-ccff4df253ed">
+        <Properties>
+            <Name>ДействуетС</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Действует с</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <TabularSection uuid="f87e11c5-e4ea-5615-a6f9-174b24423dbf">
+        <InternalInfo>
+            <xr:GeneratedType name="DocumentTabularSection.УстановкаОплатыПреподавателей.Ставки" category="TabularSection"><xr:TypeId>b4bc60ee-3475-51a5-95f2-966384c8fd36</xr:TypeId><xr:ValueId>92e295e0-878e-530e-87ea-554dc381de42</xr:ValueId></xr:GeneratedType>
+            <xr:GeneratedType name="DocumentTabularSectionRow.УстановкаОплатыПреподавателей.Ставки" category="TabularSectionRow"><xr:TypeId>06735abb-f32e-543c-97bd-010b8662c83b</xr:TypeId><xr:ValueId>88cbaec0-d836-58a5-838d-9df5ab397c69</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Ставки</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Ставки</v8:content></v8:item></Synonym>
+            <Comment/>
+            <ToolTip/>
+            <FillChecking>DontCheck</FillChecking>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="364a3365-249e-54e6-9007-222e099c4a27">
+        <Properties>
+            <Name>Преподаватель</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Преподаватель</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Преподаватели</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="ce6fe49a-9990-5c7f-8c51-5be983d13380">
+        <Properties>
+            <Name>Предмет</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Предмет</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Предметы</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="145d2150-69f3-5fb5-baed-d258757f0235">
+        <Properties>
+            <Name>Ставка</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Ставка, руб.</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>11</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+    </Attribute>
+        </ChildObjects>
+    </TabularSection>
+        </ChildObjects>
+    </Document>
+</MetaDataObject>
