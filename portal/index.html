@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Центр развития · Рабочий кабинет</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-action="schedule">
+        <span class="logomark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Центр развития<small>Рабочий кабинет</small></span>
+      </a>
+      <nav class="navigation" aria-label="Разделы кабинета">
+        <button type="button" class="nav-link" data-action="schedule" data-nav="schedule"><i class="nav-icon calendar" aria-hidden="true"></i>Расписание</button>
+        <button type="button" class="nav-link" data-action="students" data-nav="students" data-admin hidden><i class="nav-icon person" aria-hidden="true"></i>Ученики</button>
+        <button type="button" class="nav-link" data-action="refunds" data-nav="refunds" data-admin hidden><i class="nav-icon receipt" aria-hidden="true"></i>Перерасчёты</button>
+      </nav>
+      <div class="side-footer">
+        <label for="profile">Учебная роль</label>
+        <select id="profile" aria-label="Выбрать роль в учебной базе">
+          <option value="admin">Администратор</option>
+          <option value="teacher">Преподаватель</option>
+        </select>
+        <span id="profile-name"></span>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <span id="context" class="context"></span>
+        <span id="connection" class="connection"><i aria-hidden="true"></i>Подключение к 1С</span>
+      </header>
+      <main id="content" class="content" tabindex="-1">
+        <div class="notice loading">Загружаем кабинет…</div>
+      </main>
+    </div>
+  </div>
+  <dialog id="draft-dialog">
+    <form id="draft-form" class="dialog-body">
+      <h2>Подготовить перерасчёт</h2>
+      <p class="muted" id="draft-purchase"></p>
+      <label id="close-field">Дата досрочного завершения
+        <input type="date" name="close_date" id="close-date">
+        <small>Для завершившегося по сроку абонемента оставьте поле пустым.</small>
+      </label>
+      <p role="alert" id="draft-error" class="error" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" class="button secondary" data-action="close-draft">Отмена</button>
+        <button type="submit" class="button primary">Рассчитать в 1С</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

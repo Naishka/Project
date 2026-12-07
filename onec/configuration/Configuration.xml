@@ -291,6 +291,7 @@
 			<Enum>СтатусыПосещения</Enum>
 			<Enum>ВидыУслуг</Enum>
 			<Enum>ОснованияВозврата</Enum>
+			<CommonModule>ВебКабинетЦентра</CommonModule>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
