@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Enum uuid="2da85e94-eba8-5837-a82b-59f02a929a07">
+        <InternalInfo><xr:GeneratedType name="EnumRef.ОснованияВозврата" category="Ref"><xr:TypeId>d3ae4c52-2516-50dc-8c69-2da4b694d678</xr:TypeId><xr:ValueId>ea0f23fb-e290-5ed3-93f7-1f21d2205f6e</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="EnumManager.ОснованияВозврата" category="Manager"><xr:TypeId>f927d9c9-db37-5a27-8437-f589835df23a</xr:TypeId><xr:ValueId>83e0e5bb-f4e8-57ad-8de0-631dbdeb42cb</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="EnumList.ОснованияВозврата" category="List"><xr:TypeId>1d08c74d-6835-5683-9b6b-ed5528068254</xr:TypeId><xr:ValueId>eed352f3-c43e-5a62-8368-d7e2511a84a3</xr:ValueId></xr:GeneratedType></InternalInfo>
+        <Properties><Name>ОснованияВозврата</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Основания возврата</v8:content></v8:item></Synonym><Comment/>
+            <UseStandardCommands>false</UseStandardCommands>
+        </Properties>
+        <ChildObjects>
+    <EnumValue uuid="cb791881-6d32-5cab-bc9f-5b14698d5bec">
+        <Properties><Name>ОтменаЦентром</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Отмена по вине центра</v8:content></v8:item></Synonym><Comment/></Properties>
+    </EnumValue>
+    <EnumValue uuid="205785ff-3a07-5b3c-9328-99e62cc4d02c">
+        <Properties><Name>УважительныйПропуск</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Подтвержденный уважительный пропуск</v8:content></v8:item></Synonym><Comment/></Properties>
+    </EnumValue>
+    <EnumValue uuid="29542f8e-1da4-542f-adf3-5cc1fb687219">
+        <Properties><Name>ДосрочноеЗавершение</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Досрочное завершение</v8:content></v8:item></Synonym><Comment/></Properties>
+    </EnumValue>
+    <EnumValue uuid="b4beff07-087c-5a42-aced-19cff1d25dbb">
+        <Properties><Name>НеиспользованныеЗанятия</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Неиспользованные разовые занятия</v8:content></v8:item></Synonym><Comment/></Properties>
+    </EnumValue></ChildObjects>
+    </Enum>
+</MetaDataObject>

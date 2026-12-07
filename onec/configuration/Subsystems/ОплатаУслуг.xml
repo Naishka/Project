@@ -16,6 +16,7 @@
                 <xr:Item xsi:type="xr:MDObjectRef">Document.УстановкаЦен</xr:Item>
                 <xr:Item xsi:type="xr:MDObjectRef">Document.ПокупкаАбонемента</xr:Item>
                 <xr:Item xsi:type="xr:MDObjectRef">Document.РазовоеЗанятие</xr:Item>
+                <xr:Item xsi:type="xr:MDObjectRef">Document.ПересчетСредств</xr:Item>
             </Content>
         </Properties>
         <ChildObjects/>

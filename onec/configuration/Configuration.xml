@@ -267,6 +267,7 @@
 			<CommonModule>УчебныеПроверкиСправочников</CommonModule>
 			<CommonModule>СоставГруппЦентра</CommonModule>
 			<CommonModule>УчетОплатыЦентра</CommonModule>
+			<CommonModule>ВозвратыУслуг</CommonModule>
 			<Catalog>Ученики</Catalog>
 			<Catalog>КонтактныеЛица</Catalog>
 			<Catalog>Преподаватели</Catalog>
@@ -281,8 +282,10 @@
 			<Document>УстановкаЦен</Document>
 			<Document>ПокупкаАбонемента</Document>
 			<Document>РазовоеЗанятие</Document>
+			<Document>ПересчетСредств</Document>
 			<Enum>СтатусыПосещения</Enum>
 			<Enum>ВидыУслуг</Enum>
+			<Enum>ОснованияВозврата</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
