@@ -270,6 +270,7 @@
 			<CommonModule>УчетОплатыЦентра</CommonModule>
 			<CommonModule>ВозвратыУслуг</CommonModule>
 			<CommonModule>РасчетыОплатыПреподавателей</CommonModule>
+			<CommonModule>ПоясненияПересчетов</CommonModule>
 			<Catalog>Ученики</Catalog>
 			<Catalog>КонтактныеЛица</Catalog>
 			<Catalog>Преподаватели</Catalog>

@@ -160,6 +160,22 @@
     </Attribute>
         </ChildObjects>
     </TabularSection>
+    <Command uuid="000568a8-589f-5d65-a371-ed83f5e75e1f">
+        <Properties>
+            <Name>ОбъяснитьСумму</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Объяснить сумму</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Group>FormCommandBarImportant</Group>
+            <CommandParameterType><v8:TypeDescription><v8:Type>cfg:DocumentRef.ПересчетСредств</v8:Type></v8:TypeDescription></CommandParameterType>
+            <ParameterUseMode>Single</ParameterUseMode>
+            <ModifiesData>false</ModifiesData>
+            <Representation>Text</Representation>
+            <ToolTip/>
+            <Picture/>
+            <Shortcut/>
+            <OnMainServerUnavalableBehavior>Auto</OnMainServerUnavalableBehavior>
+        </Properties>
+    </Command>
         </ChildObjects>
     </Document>
 </MetaDataObject>
