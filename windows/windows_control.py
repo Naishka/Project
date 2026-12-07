@@ -30,6 +30,16 @@ OLLAMA = "http://127.0.0.1:11434"
 NEW_SESSION = subprocess.DETACHED_PROCESS | subprocess.CREATE_NEW_PROCESS_GROUP
 KERNEL = ctypes.WinDLL("kernel32", use_last_error=True)
 PSAPI = ctypes.WinDLL("psapi", use_last_error=True)
+USER = ctypes.WinDLL("user32", use_last_error=True)
+ENUM_WINDOW = ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)
+SW_HIDE, WM_CLOSE, GW_OWNER = 0, 0x0010, 4
+USER.EnumWindows.argtypes = (ENUM_WINDOW, wintypes.LPARAM)
+USER.GetWindowThreadProcessId.argtypes = (wintypes.HWND, ctypes.POINTER(wintypes.DWORD))
+USER.GetWindow.argtypes = (wintypes.HWND, wintypes.UINT)
+USER.GetWindow.restype = wintypes.HWND
+USER.GetWindowTextLengthW.argtypes = (wintypes.HWND,)
+USER.ShowWindowAsync.argtypes = (wintypes.HWND, wintypes.INT)
+USER.PostMessageW.argtypes = (wintypes.HWND, wintypes.UINT, wintypes.WPARAM, wintypes.LPARAM)
 KERNEL.OpenProcess.argtypes = (wintypes.DWORD, wintypes.BOOL, wintypes.DWORD)
 KERNEL.OpenProcess.restype = wintypes.HANDLE
 KERNEL.CloseHandle.argtypes = (wintypes.HANDLE,)
@@ -134,11 +144,11 @@ def switch_lock():
             msvcrt.locking(lock.fileno(), msvcrt.LK_UNLCK, 1)
 
 
-def spawn(owned, name, command, log, *, minimized=False, env=None):
+def spawn(owned, name, command, log, *, hidden=False, env=None):
     startup = subprocess.STARTUPINFO()
-    if minimized:
+    if hidden:
         startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
-        startup.wShowWindow = 7  # SW_SHOWMINNOACTIVE
+        startup.wShowWindow = SW_HIDE
     with (RUNTIME / log).open("ab") as output:
         child = subprocess.Popen(command, cwd=ROOT, env=env, stdin=subprocess.DEVNULL,
                                  stdout=output, stderr=subprocess.STDOUT,
@@ -168,6 +178,30 @@ def eventually(check, timeout):
             return True
         time.sleep(0.25)
     return bool(check())
+
+
+def bridge_windows(record):
+    pid, started = record
+    windows = []
+
+    @ENUM_WINDOW
+    def collect(window, _):
+        owner_pid = wintypes.DWORD()
+        USER.GetWindowThreadProcessId(window, ctypes.byref(owner_pid))
+        if owner_pid.value == pid and not USER.GetWindow(window, GW_OWNER) and USER.GetWindowTextLengthW(window):
+            windows.append(window)
+        return True
+
+    with process_handle(pid) as handle:
+        times = process_times(handle)
+        if times and times[0] == started:
+            USER.EnumWindows(collect, 0)
+    return windows
+
+
+def hide_bridge(record):
+    for window in bridge_windows(record):
+        USER.ShowWindowAsync(window, SW_HIDE)
 
 
 def can_bind(port):
@@ -242,7 +276,9 @@ def start(args, port, site):
     if "bridge" not in owned:
         spawn(owned, "bridge", [str(onec), "ENTERPRISE", "/F", str(base), "/C", f"portal-demo={CONNECTION}",
                                "/Out", str(RUNTIME / "1c.log"), "/DisableStartupDialogs"],
-              "1c-launch.log", minimized=True)
+              "1c-launch.log", hidden=True)
+        eventually(lambda: bridge_windows(owned["bridge"]), 5)
+    hide_bridge(owned["bridge"])
     if not args.no_designer and "designer" not in owned:
         spawn(owned, "designer", [str(onec), "DESIGNER", "/F", str(designer), "/DisableStartupDialogs"],
               "1c-launch.log")
@@ -310,9 +346,13 @@ def ollama_workers(owned):
 
 def stop():
     owned = owned_processes()
-    native = [owned[name] for name in ("bridge", "designer", "enterprise") if name in owned]
+    native = [owned[name] for name in ("designer", "enterprise") if name in owned]
     workers = ollama_workers(owned)
     try:
+        if "bridge" in owned:
+            # A hidden window has no MainWindowHandle for CloseMainWindow().
+            for window in bridge_windows(owned["bridge"]):
+                USER.PostMessageW(window, WM_CLOSE, 0, 0)
         close_onec(native)
     finally:
         for name in ("warm", "ollama", "site"):
@@ -323,8 +363,10 @@ def stop():
         eventually(lambda: not owned_processes(), 8)
         remaining = owned_processes()
         save(remaining)
-    if remaining.keys() & {"bridge", "designer", "enterprise"}:
+    if remaining.keys() & {"designer", "enterprise"}:
         raise RuntimeError("1С ожидает завершения. Сохраните изменения, закройте окно 1С и повторите выключение.")
+    if "bridge" in remaining:
+        raise RuntimeError("Сеанс обмена 1С ещё завершает работу. Повторите выключение.")
     if remaining:
         raise RuntimeError("Некоторые процессы проекта ещё завершаются. Повторите выключение.")
     print("Сайт и процессы проекта остановлены.")
