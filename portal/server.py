@@ -61,10 +61,10 @@ class Cabinet:
         self.sessions = {}
         self.jobs = {}
         self.bridge = {}
-        self.last_seen = 0
+        self.last_seen = None
 
     def connected(self):
-        return time.monotonic() - self.last_seen < BRIDGE_TTL
+        return self.last_seen is not None and time.monotonic() - self.last_seen < BRIDGE_TTL
 
     def housekeep(self, now):
         self.sessions = {key: session for key, session in self.sessions.items() if now - session.touched < 8 * 3600}
