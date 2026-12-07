@@ -247,8 +247,10 @@ def start(args, port, site):
         spawn(owned, "designer", [str(onec), "DESIGNER", "/F", str(designer), "/DisableStartupDialogs"],
               "1c-launch.log")
     if not args.no_designer and "enterprise" not in owned:
-        spawn(owned, "enterprise", [str(onec), "ENTERPRISE", "/F", str(DEMO_BASE), "/C", "enterprise-start",
-                                   "/DisableStartupDialogs"], "1c-launch.log")
+        command = [str(onec), "ENTERPRISE", "/F", str(DEMO_BASE), "/C", "enterprise-start"]
+        if args.onec_user:
+            command.extend(["/N", args.onec_user, "/DisableStartupDialogs"])
+        spawn(owned, "enterprise", command, "1c-launch.log")
     if os.environ.get("TRPK_SKIP_OLLAMA") != "1":
         try:
             start_ollama(owned)
@@ -425,6 +427,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("start", "stop", "status", "warm"), nargs="?", default="start")
     parser.add_argument("--onec-exe", type=Path, help="Путь к 1cv8t.exe или 1cv8.exe")
+    parser.add_argument("--onec-user", help="Имя пользователя демонстрационной базы 1С")
     parser.add_argument("--no-designer", action="store_true", help="Только кабинет и сеанс обмена")
     args = parser.parse_args()
     try:
