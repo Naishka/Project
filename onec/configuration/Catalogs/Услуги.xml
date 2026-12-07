@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Catalog uuid="22d9b60c-2463-5fa4-8506-9904b7734ec5">
+        <InternalInfo>
+        <xr:GeneratedType name="CatalogObject.Услуги" category="Object"><xr:TypeId>e2a8ed35-df3d-52bf-8144-7dfd86176ca4</xr:TypeId><xr:ValueId>a018c6eb-a33b-590a-9d78-16210f015098</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogRef.Услуги" category="Ref"><xr:TypeId>cd54d5b2-7c3d-5723-b772-936c56a8b965</xr:TypeId><xr:ValueId>f608d6ec-17d9-53ee-b31c-15d826d1c05e</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogSelection.Услуги" category="Selection"><xr:TypeId>63ecbb39-52a3-566d-973b-8a26ecadb512</xr:TypeId><xr:ValueId>13934193-49a3-52ae-a006-873fa2420d5f</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogList.Услуги" category="List"><xr:TypeId>e0123bcd-ab26-5e97-bfd6-0f2f7e76f6f3</xr:TypeId><xr:ValueId>bea8b117-94cf-57de-8848-124bca524d31</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="CatalogManager.Услуги" category="Manager"><xr:TypeId>9ad437d6-672a-56ff-8bd2-98d8c1677ddd</xr:TypeId><xr:ValueId>b2e921b6-47f9-565f-8398-7dd4b2fa00b7</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Услуги</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Услуги</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Hierarchical>false</Hierarchical>
+            <UseStandardCommands>true</UseStandardCommands>
+            <CodeLength>9</CodeLength>
+            <CodeType>String</CodeType>
+            <CodeAllowedLength>Variable</CodeAllowedLength>
+            <CodeSeries>WholeCatalog</CodeSeries>
+            <DescriptionLength>150</DescriptionLength>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <DefaultPresentation>AsDescription</DefaultPresentation>
+            <EditType>InDialog</EditType>
+            <InputByString><xr:Field>Catalog.Услуги.StandardAttribute.Description</xr:Field></InputByString>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="2ad63717-5aca-5390-b216-f3a0e9f36931">
+        <Properties>
+            <Name>ВидУслуги</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Вид услуги</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:EnumRef.ВидыУслуг</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="0bb993b9-696e-5ee0-b34b-3ab65fbf7bad">
+        <Properties>
+            <Name>СрокМесяцев</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Срок в месяцах</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>3</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+    </Attribute>
+        </ChildObjects>
+    </Catalog>
+</MetaDataObject>

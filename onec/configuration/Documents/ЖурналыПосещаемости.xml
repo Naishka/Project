@@ -120,6 +120,15 @@
             <Type><v8:Type>xs:boolean</v8:Type></Type>
         </Properties>
     </Attribute>
+
+    <Attribute uuid="6249b229-6c18-5ff0-9ea9-6d7d3b40bc5b">
+        <Properties>
+            <Name>РазоваяПокупка</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Разовая покупка</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:DocumentRef.РазовоеЗанятие</v8:Type></Type>
+        </Properties>
+    </Attribute>
         </ChildObjects>
     </TabularSection>
         </ChildObjects>

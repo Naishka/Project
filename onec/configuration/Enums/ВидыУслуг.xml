@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Enum uuid="c4a8793d-30fa-50d0-8296-d6fdecc46124">
+        <InternalInfo><xr:GeneratedType name="EnumRef.ВидыУслуг" category="Ref"><xr:TypeId>149bb09b-e06e-5eff-a504-5b724f90b5b4</xr:TypeId><xr:ValueId>16507a1c-ecd7-5023-a6eb-9c8b3a878664</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="EnumManager.ВидыУслуг" category="Manager"><xr:TypeId>c43a7144-e3f3-5d37-acd6-90f6c454253a</xr:TypeId><xr:ValueId>120c917e-aa9f-50db-ab1b-ebe2b74c9f59</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="EnumList.ВидыУслуг" category="List"><xr:TypeId>8f8f2f24-aefb-5093-ad10-6ada00b21127</xr:TypeId><xr:ValueId>6de11571-4255-5b6e-ae28-9bc99e75f879</xr:ValueId></xr:GeneratedType></InternalInfo>
+        <Properties><Name>ВидыУслуг</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Виды услуг</v8:content></v8:item></Synonym><Comment/>
+            <UseStandardCommands>false</UseStandardCommands>
+        </Properties>
+        <ChildObjects>
+    <EnumValue uuid="b20ad9cd-f9d5-5140-947f-2b6bf0a1313a">
+        <Properties><Name>Абонемент</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Абонемент</v8:content></v8:item></Synonym><Comment/></Properties>
+    </EnumValue>
+    <EnumValue uuid="79733ee0-d768-5d91-8bd4-6cbeb314d9cc">
+        <Properties><Name>РазовоеЗанятие</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Разовое занятие</v8:content></v8:item></Synonym><Comment/></Properties>
+    </EnumValue></ChildObjects>
+    </Enum>
+</MetaDataObject>

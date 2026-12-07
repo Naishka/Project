@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Document uuid="d4466a84-36c2-51c9-a643-1da9384e7039">
+        <InternalInfo><xr:GeneratedType name="DocumentObject.ПокупкаАбонемента" category="Object"><xr:TypeId>863e2767-d491-5ec4-8318-9584fd9de826</xr:TypeId><xr:ValueId>4858e092-b8bf-5b7e-a9d8-3c0c4ce9a91e</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentRef.ПокупкаАбонемента" category="Ref"><xr:TypeId>2d1285a0-e421-58a7-8a9c-c989ff41f0b5</xr:TypeId><xr:ValueId>92bf7a38-3882-5426-9ae7-e772ae131f06</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentSelection.ПокупкаАбонемента" category="Selection"><xr:TypeId>898d13d3-d961-5ffc-9fe9-e013500bc74b</xr:TypeId><xr:ValueId>7007ac11-cd29-5ae3-bb21-35274422a11d</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentList.ПокупкаАбонемента" category="List"><xr:TypeId>5b27cf5e-e5b1-5d2d-9ef9-fac1a536a655</xr:TypeId><xr:ValueId>cfd2fa78-7a0b-59b9-9570-bc43a1543300</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentManager.ПокупкаАбонемента" category="Manager"><xr:TypeId>39946883-2bb1-53b8-90dd-f438609540bd</xr:TypeId><xr:ValueId>8f3f394c-f2ef-5766-a1a3-68e415b7df98</xr:ValueId></xr:GeneratedType></InternalInfo>
+        <Properties>
+            <Name>ПокупкаАбонемента</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Покупка абонемента</v8:content></v8:item></Synonym>
+            <Comment/>
+            <UseStandardCommands>true</UseStandardCommands>
+            <NumberType>String</NumberType>
+            <NumberLength>11</NumberLength>
+            <NumberAllowedLength>Variable</NumberAllowedLength>
+            <NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <Posting>Allow</Posting>
+            <RealTimePosting>Deny</RealTimePosting>
+            <PostInPrivilegedMode>false</PostInPrivilegedMode>
+            <UnpostInPrivilegedMode>false</UnpostInPrivilegedMode>
+            <DataLockControlMode>Managed</DataLockControlMode>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="64cd2988-4b0f-56a9-8a74-b4c0bde1c2ff">
+        <Properties>
+            <Name>Ученик</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Ученик</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Ученики</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="f4505ee2-4a20-5ebe-8e38-4840bb89fe7b">
+        <Properties>
+            <Name>Группа</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Группа</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.УчебныеГруппы</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="fe3809b9-392c-5475-91cb-09b32627aacc">
+        <Properties>
+            <Name>Услуга</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Услуга</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Услуги</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="0cf96103-4458-53dd-9a47-bda98960e2e2">
+        <Properties>
+            <Name>Предмет</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Предмет</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Предметы</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="b7c8b09f-04be-5740-87bc-c32c8ca2c73e">
+        <Properties>
+            <Name>НачалоАбонемента</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Начало абонемента</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="88e2c9d9-e916-5e89-9351-721423ab6de2">
+        <Properties>
+            <Name>ОкончаниеАбонемента</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Окончание абонемента</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="86734300-fe00-511e-b045-7c6ecf6574fd">
+        <Properties>
+            <Name>СрокМесяцев</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Срок в месяцах</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>3</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="a4f567be-5c1a-5550-a41d-c8e392e255dd">
+        <Properties>
+            <Name>Цена</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Цена, руб.</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>11</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="b0c25577-6851-59f7-b164-f2051aadcda5">
+        <Properties>
+            <Name>ИсточникЦены</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Установка цены</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:DocumentRef.УстановкаЦен</v8:Type></Type>
+        </Properties>
+    </Attribute>
+        </ChildObjects>
+    </Document>
+</MetaDataObject>

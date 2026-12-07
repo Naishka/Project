@@ -262,9 +262,11 @@
 			<Subsystem>УченикиИПредставители</Subsystem>
 			<Subsystem>УчебныеСправочники</Subsystem>
 			<Subsystem>Расписание</Subsystem>
+			<Subsystem>ОплатаУслуг</Subsystem>
 			<CommonModule>ПерерасчетыЦентра</CommonModule>
 			<CommonModule>УчебныеПроверкиСправочников</CommonModule>
 			<CommonModule>СоставГруппЦентра</CommonModule>
+			<CommonModule>УчетОплатыЦентра</CommonModule>
 			<Catalog>Ученики</Catalog>
 			<Catalog>КонтактныеЛица</Catalog>
 			<Catalog>Преподаватели</Catalog>
@@ -274,8 +276,13 @@
 			<Catalog>ПричиныОтменыЗанятий</Catalog>
 			<Document>ГрафикиЗанятий</Document>
 			<Catalog>ПричиныПропусков</Catalog>
+			<Catalog>Услуги</Catalog>
 			<Document>ЖурналыПосещаемости</Document>
+			<Document>УстановкаЦен</Document>
+			<Document>ПокупкаАбонемента</Document>
+			<Document>РазовоеЗанятие</Document>
 			<Enum>СтатусыПосещения</Enum>
+			<Enum>ВидыУслуг</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

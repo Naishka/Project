@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+
+    <Document uuid="7e6e1a89-8cd8-5242-8e36-4d9cf8f4eeff">
+        <InternalInfo><xr:GeneratedType name="DocumentObject.УстановкаЦен" category="Object"><xr:TypeId>59dfd657-e623-5bfe-81f0-51d440a5710f</xr:TypeId><xr:ValueId>c2cb3d05-3ce5-5fa1-9c9f-ca433e39f481</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentRef.УстановкаЦен" category="Ref"><xr:TypeId>a66fc5a7-2ea4-5cee-9e6f-75da00a3395d</xr:TypeId><xr:ValueId>38f940cf-5aba-54a2-b38a-2de38ee207bd</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentSelection.УстановкаЦен" category="Selection"><xr:TypeId>719fbea8-fd1c-52f1-9e0b-1b71e4971126</xr:TypeId><xr:ValueId>25d4e19f-d8cf-58ba-9054-36a620fdfcf9</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentList.УстановкаЦен" category="List"><xr:TypeId>f28b4e3a-9071-53be-bda0-3ee453205d97</xr:TypeId><xr:ValueId>7af15f73-ccbd-5f6f-9df9-57cb6537030a</xr:ValueId></xr:GeneratedType>
+        <xr:GeneratedType name="DocumentManager.УстановкаЦен" category="Manager"><xr:TypeId>925b48c5-8f4f-5f0b-bd2c-333667b99e33</xr:TypeId><xr:ValueId>0c1222f1-f677-5542-8272-7525cd696f9f</xr:ValueId></xr:GeneratedType></InternalInfo>
+        <Properties>
+            <Name>УстановкаЦен</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Установка цен</v8:content></v8:item></Synonym>
+            <Comment/>
+            <UseStandardCommands>true</UseStandardCommands>
+            <NumberType>String</NumberType>
+            <NumberLength>11</NumberLength>
+            <NumberAllowedLength>Variable</NumberAllowedLength>
+            <NumberPeriodicity>Nonperiodical</NumberPeriodicity>
+            <CheckUnique>true</CheckUnique>
+            <Autonumbering>true</Autonumbering>
+            <Posting>Allow</Posting>
+            <RealTimePosting>Deny</RealTimePosting>
+            <PostInPrivilegedMode>false</PostInPrivilegedMode>
+            <UnpostInPrivilegedMode>false</UnpostInPrivilegedMode>
+            <DataLockControlMode>Managed</DataLockControlMode>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="b74ed85f-574e-57e0-8ff8-3c23f3f5f7b8">
+        <Properties>
+            <Name>ДействуетС</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Действует с</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type>
+        </Properties>
+    </Attribute>
+    <TabularSection uuid="85ccf5e8-5fc7-5862-b864-89e7156dfb40">
+        <InternalInfo>
+            <xr:GeneratedType name="DocumentTabularSection.УстановкаЦен.Цены" category="TabularSection"><xr:TypeId>ad5915ad-7489-57ea-a84f-4046ae12172e</xr:TypeId><xr:ValueId>47ef8388-e65d-59e6-87e8-abfbc6043cd7</xr:ValueId></xr:GeneratedType>
+            <xr:GeneratedType name="DocumentTabularSectionRow.УстановкаЦен.Цены" category="TabularSectionRow"><xr:TypeId>b745fd71-9e5c-59b3-acb4-9cb636c94310</xr:TypeId><xr:ValueId>dac5889c-e474-5924-a6d4-a23be39795d2</xr:ValueId></xr:GeneratedType>
+        </InternalInfo>
+        <Properties>
+            <Name>Цены</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Цены</v8:content></v8:item></Synonym>
+            <Comment/>
+            <ToolTip/>
+            <FillChecking>DontCheck</FillChecking>
+        </Properties>
+        <ChildObjects>
+    <Attribute uuid="3f09e118-bf42-53bb-9945-3eeba61ab1db">
+        <Properties>
+            <Name>Предмет</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Предмет</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Предметы</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="ea7ba77f-1b28-5b8c-8ed8-3cc85793781b">
+        <Properties>
+            <Name>Услуга</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Услуга</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>cfg:CatalogRef.Услуги</v8:Type></Type>
+        </Properties>
+    </Attribute>
+    <Attribute uuid="74a9d5f3-a131-5eff-9ff5-578a8af1b560">
+        <Properties>
+            <Name>Цена</Name>
+            <Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Цена, руб.</v8:content></v8:item></Synonym>
+            <Comment/>
+            <Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>11</v8:Digits><v8:FractionDigits>2</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></Type>
+        </Properties>
+    </Attribute>
+        </ChildObjects>
+    </TabularSection>
+        </ChildObjects>
+    </Document>
+</MetaDataObject>
